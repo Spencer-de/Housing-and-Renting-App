@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "MeoTech Rents",
+    "slug": "MeoTech-Rents",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/MeoTech.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.spencerdan.MeoTech-Rents"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/MeoTech.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      "expo-mail-composer",
+      "expo-asset",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow MeoTech Rents to access your photos to upload property images.",
+          "cameraPermission": "Allow MeoTech Rents to use your camera to take property photos."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
